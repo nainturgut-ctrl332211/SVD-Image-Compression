@@ -6,7 +6,7 @@
 
 ### Rank 5
 
-![Rank 5](images/rank_5.png)
+![Rank 5](rank_5.png)
 
 ### Rank 20
 
